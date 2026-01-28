@@ -1,0 +1,98 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(240, 238, 238, 0.766);
+}
+.logo{
+    margin: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-between;
+    border: 1px solid;
+    padding: 10px;
+    border: none;
+    background-color: white
+}
+.text{
+    width: 600px;
+    margin: 5px;
+    padding: 5px;
+}
+.login{
+    border: none;
+    font-size: 15px;
+    font-weight: 200;
+    background-color: white;
+}
+.cart{
+    border: none;
+    font-size:15px ;
+    font-weight: 200;
+    background-color: white;
+}
+.b1{
+    border: none;
+    font-size: 15px;
+    font-weight: 200;
+    background-color: white;
+}
+.item{
+   display: flex;
+   flex-direction: row;
+   gap: 10px;
+   justify-content: space-around;
+   background-color: white;
+}
+.item>div{
+    text-align: center;
+}
+.watch{
+    margin: 20px;
+    padding: 10px;
+    background:linear-gradient(to top,green,white,orange);
+}
+p{
+   position: absolute;
+   left: 700px;
+   top: 310px;
+}
+h1{
+    position: absolute;
+    left: 700px;
+    top: 270px;
+}
+h2{
+    position: absolute;
+    left: 700px;
+    top: 350px;
+}
+.l2{
+    position: absolute;
+    left: 1200px;
+    top: 250px;
+    height: 100px;
+    width: 100px;
+}
+.icici1{
+    position: absolute;
+    left: 750px;
+    top: 400px;
+
+    width: 200px;
+
+}
+
+@media(max-width:900px){
+    .watch{
+        flex-direction:column;
+        text-align:center;
+    }
+    .watch-images{
+        justify-content:center;
+        margin-top:20px;
+    }
+}
